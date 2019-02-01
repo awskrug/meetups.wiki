@@ -4,10 +4,18 @@ AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임�
 
 - 과거 행사 자료
   - 발표
-    - 1 번째 모임 (04월 05일) - https://www.meetup.com/ko-KR/awskrug/events/248846960/
-      1. 성공적인 오픈 이노베이션을 위한 커뮤니티 활용법 - AWS 정도현님 : 기업에게 있어서 오픈 이노베이션의 진정한 가치가 무엇인지에 대해서 살펴보고 개발자 커뮤니티활동을 통해 오픈 이노베이션을 가속 시킬 수 있는 아이디어를 살펴봅니다.
+    - 1 번째 모임 (04월 05일) - https://www.meetup.com/awskrug/events/248846960/
+      1. 성공적인 오픈 이노베이션을 위한 커뮤니티 활용법 - 정도현님 (AWS) : 기업에게 있어서 오픈 이노베이션의 진정한 가치가 무엇인지에 대해서 살펴보고 개발자 커뮤니티활동을 통해 오픈 이노베이션을 가속 시킬 수 있는 아이디어를 살펴봅니다.
 
-      2. VMware Cloud on AWS 기술 분석 및 효과성 검증 - SDS 김종서님 : VMC on AWS을 활용한 Hybrid Cloud 구현, VMC on AWS 적용 효과성 분석 및 Use Case
+      2. VMware Cloud on AWS 기술 분석 및 효과성 검증 - 김종서님 (SDS) : VMC on AWS을 활용한 Hybrid Cloud 구현, VMC on AWS 적용 효과성 분석 및 Use Case
+
+    - 2 번째 모임(05월 14일) - https://www.meetup.com/awskrug/events/249798209/
+      1. AWS 아마존 웹 서비스 책 없이 시작하기 - 이준구님 (SDS) : 1. 처음 해보는 AWS 인프라 구성
+: VPC, Private Subnet, Public Subnet 등 AWS 인프라 구성에 대한 간략한 설명
+2. EC2 에 L2 서버 구성하기
+: EC2 Computer 환경에 L2 서비스를 위한 서버 팩 설치 내용 설명
+3. L2 클라이언트 실행
+: L2 클라이언트가 설치되어 있는 PC 에서 L2 게임 실행
 
     - 3 번째 모임 (06월 11일) - https://www.meetup.com/awskrug/events/251164953/
       1. AWS Messaging Service(SQS, SNS, SES) 살펴보기 - 이정학님 : 이번 발표에서는 Simple Queue Service, Simple Notification Service의 개요와 사용 이유를 살펴보고 두 서비스의 간단한 시연을 진행합니다.
