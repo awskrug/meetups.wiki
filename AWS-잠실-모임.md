@@ -17,6 +17,10 @@ AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임�
          2. EC2 에 L2 서버 구성하기 : EC2 Computer 환경에 L2 서비스를 위한 서버 팩 설치 내용 설명
          3. L2 클라이언트 실행 : L2 클라이언트가 설치되어 있는 PC 에서 L2 게임 실행
 
+      2. 해외오피스를 위한 AWS workspaces+Workdocs 구축 경험기 - 류한진님(이랜드)
+
+      3. 무료AWS 학습 리소스 총정리 - 정도현님 (AWS) : 과금걱정없이 마음껏 AWS를 배울 수 있는 방법들에 대해서 소개합니다.
+
     - 3 번째 모임 (06월 11일) - https://www.meetup.com/awskrug/events/251164953/
       1. AWS Messaging Service(SQS, SNS, SES) 살펴보기 - 이정학님 : 이번 발표에서는 Simple Queue Service, Simple Notification Service의 개요와 사용 이유를 살펴보고 두 서비스의 간단한 시연을 진행합니다.
 
