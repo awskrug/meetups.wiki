@@ -35,9 +35,9 @@ AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임�
 
       3. AWS IoT Platform 구축 사례 - 이인규님 (포스코ICT) : IoT 서비스를 활용한 Platform 구축 사례 공유
 
-    - 5 번째 모임 : 핸즈온 (08월 13일) - https://www.meetup.com/awskrug/events/253161992/
+    - 5 번째 모임 (08월 13일) - https://www.meetup.com/awskrug/events/253161992/
       
-      이번 엔터프라이즈 모임에서는 핸즈온 실습으로 모임을 진행합니다.
+      이번 엔터프라이즈 모임에서는 **핸즈온 실습**으로 모임을 진행합니다.
 
       실습에서는 EC2, RDS, S3를 사용하여 Conduit라 불리는 오픈소스 테스트 애플리케이션을 설정하고 배포하는 전 과정을 직접 수행해 보실 수 있습니다.
 
@@ -47,3 +47,13 @@ AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임�
       1. Cloud 데이터 관리의 도전 과제 및 해법 - 김진학님 (NetApp)
       2. Cloud 내에서 Enterprise 레벨의 성능, 기능, 효율성을 제공하는 다양한 데이터 관리 솔루션들 소개 및 Use Case - 서상원님 (NetApp)
       3. Enterprise 대규모 MSA with DevOps - 송주영님 (삼성전자)
+
+    - 7 번째 모임 (10월 29일) - https://www.meetup.com/awskrug/events/255049469/
+      1. 엔터프라이즈 AI 도입 사례 연구 -  정도현님 (AWS) : 엔터프라이즈 기업에 있어서의 AI 도입 사례를 살펴보고 기업의 AI도입에 있어서 어떠한 접근방식을 택할 수 있는지 이야기 해 보고자 합니다. 그리고 웹/앱 개발자 개개인이 AI를 배우는데 사용할 수 있는 접근방식에 대해서도 알아봅니다.
+      2. 퍼블릭 클라우드의 데이터 마이그레이션 기술 - 김정훈님(SDS)
+
+    - 8 번째 모임 (11월 19일) - https://www.meetup.com/awskrug/events/256025238/
+      
+      이번 엔터프라이즈 모임에서는 ElasticBeanstalk에 대한 **핸즈온 실습**으로 모임을 진행합니다.
+
+      실습에서는 ElasticBeanstalk을 사용하여 인기있는 블로깅 플랫폼인 워드프래스를 단일 서버 환경에서 빠르고 손쉽게 확장성을 지니도록 만드는 방법을 직접 체험해 보실 수 있습니다.
