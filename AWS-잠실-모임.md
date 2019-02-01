@@ -7,7 +7,9 @@ AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임�
     - 1 번째 모임 (04월 05일) - https://www.meetup.com/awskrug/events/248846960/
       1. 성공적인 오픈 이노베이션을 위한 커뮤니티 활용법 - 정도현님 (AWS) : 기업에게 있어서 오픈 이노베이션의 진정한 가치가 무엇인지에 대해서 살펴보고 개발자 커뮤니티활동을 통해 오픈 이노베이션을 가속 시킬 수 있는 아이디어를 살펴봅니다.
 
-      2. VMware Cloud on AWS 기술 분석 및 효과성 검증 - 김종서님 (SDS) : VMC on AWS을 활용한 Hybrid Cloud 구현, VMC on AWS 적용 효과성 분석 및 Use Case
+      2. VMware Cloud on AWS 기술 분석 및 효과성 검증 - 김종서님 (SDS) : 
+         1. VMC on AWS을 활용한 Hybrid Cloud 구현
+         2. VMC on AWS 적용 효과성 분석 및 Use Case
 
     - 2 번째 모임(05월 14일) - https://www.meetup.com/awskrug/events/249798209/
       1. AWS 아마존 웹 서비스 책 없이 시작하기 - 이준구님 (SDS) : 
