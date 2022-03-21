@@ -12,3 +12,7 @@ AWS WAF Version 2 가 출시된 이후 기존의 Classic WAF 와 비교하여 �
 * AWS Security Consultant 채용 소개 및 라이브 Q&A (35m)
 * 참가 링크: https://www.meetup.com/awskrug/events/282691502/
 
+### 2021년 4월 1일
+* AWS 환경에서 방화벽 구축하기 – AWS 환경에서 사용할 수 있는 방화벽 구성 방법과 각 구성 방법의 특징과 고려사항에 대해 알려드립니다.
+* 발표자: 신은수 님(AWS Security Specialist Solutions Architect)
+* 참가 링크: https://www.meetup.com/awskrug/events/277000884/
