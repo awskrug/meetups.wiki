@@ -2,6 +2,8 @@ AWSKRUG #enterprise 소모임이 #jamsil 소모임으로 다시 태어났습니�
 AWSKRUG #jamsil 소모임은 잠실지역에서 열리는 AWS 사용자 모임으로서 AWS 실무와 관련된 주제발표와 실습을 주된 활동으로 하고 있습니다.
 관심 있으신 분들의 많은 참여 부탁드립니다.
 
+![](https://secure.meetupstatic.com/photos/event/c/c/5/3/clean_476272307.jpeg)
+
 - 과거 행사 자료
     - 1 번째 모임 (04월 05일) - https://www.meetup.com/awskrug/events/248846960/
       1. 성공적인 오픈 이노베이션을 위한 커뮤니티 활용법 - 정도현님 (AWS) : 기업에게 있어서 오픈 이노베이션의 진정한 가치가 무엇인지에 대해서 살펴보고 개발자 커뮤니티활동을 통해 오픈 이노베이션을 가속 시킬 수 있는 아이디어를 살펴봅니다.
