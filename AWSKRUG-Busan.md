@@ -1,4 +1,4 @@
-AWSKRUG 부산(Busan) 모임은 2023년 부터 새롭게 시작합니다! 부산모임은 AWS에 관심있으시거나 처음 접하는 분들과 함께 AWS의 기초와 메인 서비스들에 대한 비기너들의 궁금증과 자유로운 Session으로 구성된 소모임입니다.  이외에도 AWS를 사용하며 느꼈던 점들 혹은 자격증을 준비중이거나 이미 취득하신 분들의 후기등 자유로운 분위기를 통해 커뮤니티의 긍정적인 시너지를 기대합니다. AWSKRUG Slack 가입은 slack.awskr.org을 통해 부탁드리며, 질문은 #gangnambeginner 채널에 가입 후 남겨주시면 감사하겠습니다.
+AWSKRUG 부산(Busan) 모임은 2023년 부터 새롭게 시작합니다! 부산모임은 AWS에 관심있으시거나 처음 접하는 분들과 함께 AWS의 기초와 메인 서비스들에 대한 궁금증과 자유로운 Session으로 구성된 소모임입니다. AWSKRUG Slack 가입은 slack.awskr.org을 통해 부탁드리며, 질문은 #busan 채널에 가입 후 남겨주시면 감사하겠습니다.
 
 ![](https://secure.meetupstatic.com/photos/event/3/9/8/b/600_467174731.webp?w=750)
 
