@@ -6,7 +6,7 @@ AWSKRUG 소모임 인큐베이팅 위키에 오신 것을 환영합니다! AWSKR
 * 졸업 후에는 별도의 GitHub 레포지터리에서 모임 정보를 공유합니다.
 
 ## 모임 진행 중
-* [AWSKRUG Busan][AWSKRUG Busan](https://github.com/awskrug/meetups/wiki/AWSKRUG-Busan)
+* [AWSKRUG Busan](https://github.com/awskrug/meetups/wiki/AWSKRUG-Busan)
 
 ## 졸업 및 정식 모임
 * [AWSKRUG Beginners](https://github.com/awskrug/meetups/wiki/AWSKRUG-Beginners)
