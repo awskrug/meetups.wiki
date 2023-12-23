@@ -24,10 +24,10 @@ AWSKRUG 부산(Busan) 모임은 2023년 부터 새롭게 시작합니다! 부산
 * Introduction to Amazon EC2
 * 참가링크: https://www.meetup.com/ko-KR/awskrug/events/245325316/
 
-### 2023년 11월 21일
+### 2017년 11월 21일
 * Introduction to AWS Lambda
 * 참가링크: https://www.meetup.com/ko-KR/awskrug/events/244851413/
 
-### 2023년 11월 3일
+### 2017년 11월 3일
 * AWS 비용 최적화 및 스팟 인스턴스 사용법
 * 참가링크: https://www.meetup.com/ko-KR/awskrug/events/244686362/
